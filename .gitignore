@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache & build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.nx/
+.npm/
+
+# Database & Environment secrets
+*.db
+.env
+.env.local
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
