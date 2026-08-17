@@ -21,7 +21,14 @@ frontend/.nx/
 # Database & Environment secrets
 *.db
 .env
-.env.local
+.env*
+
+# Internal PRD & Documentation files (Keep only README.md)
+UniHack_*.md
+architecture_and_workflow.md
+
+# Large CSV datasets
+*.csv
 
 # OS & Logs
 .DS_Store
